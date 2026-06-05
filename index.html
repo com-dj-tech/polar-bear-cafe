@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="북극곰 카페 — 일상의 고요함 속에서 즐기는 특별한 한 잔" />
+  <title>북극곰 카페 | Polar Bear Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">🐻‍❄️</span>
+        <span class="nav__logo-text">북극곰 카페</span>
+      </a>
+      <ul class="nav__list">
+        <li><a href="#about" class="nav__link">소개</a></li>
+        <li><a href="#menu" class="nav__link">메뉴</a></li>
+        <li><a href="#visit" class="nav__link">방문하기</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Arctic Café · 2024</p>
+          <h1 class="hero__title">
+            고요한 설원<br />
+            <span class="hero__title--accent">한 잔의 따뜻함</span>
+          </h1>
+          <p class="hero__desc">
+            북극의 청명함을 담은 공간.<br />
+            일상 속 잠깐의 쉼표가 되어드립니다.
+          </p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">메뉴 보기</a>
+            <a href="#visit" class="btn btn--ghost">오시는 길</a>
+          </div>
+        </div>
+        <div class="hero__mascot">
+          <div class="mascot-wrapper">
+            <svg class="mascot-svg" viewBox="0 0 320 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="북극곰 마스코트">
+              <!-- Body -->
+              <ellipse cx="160" cy="240" rx="88" ry="90" fill="#F0F4F8"/>
+              <!-- Head -->
+              <circle cx="160" cy="140" r="80" fill="#F0F4F8"/>
+              <!-- Left Ear -->
+              <circle cx="96" cy="76" r="24" fill="#F0F4F8"/>
+              <circle cx="96" cy="76" r="14" fill="#E2E8F0"/>
+              <!-- Right Ear -->
+              <circle cx="224" cy="76" r="24" fill="#F0F4F8"/>
+              <circle cx="224" cy="76" r="14" fill="#E2E8F0"/>
+              <!-- Face shading -->
+              <ellipse cx="160" cy="158" rx="46" ry="36" fill="#E2E8F0"/>
+              <!-- Eyes -->
+              <circle cx="138" cy="132" r="10" fill="#1A2332"/>
+              <circle cx="182" cy="132" r="10" fill="#1A2332"/>
+              <circle cx="141" cy="129" r="3.5" fill="white"/>
+              <circle cx="185" cy="129" r="3.5" fill="white"/>
+              <!-- Nose -->
+              <ellipse cx="160" cy="155" rx="10" ry="7" fill="#1A2332"/>
+              <!-- Mouth -->
+              <path d="M148 165 Q160 176 172 165" stroke="#1A2332" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <!-- Left Arm -->
+              <ellipse cx="88" cy="248" rx="28" ry="52" fill="#F0F4F8" transform="rotate(-12 88 248)"/>
+              <!-- Right Arm -->
+              <ellipse cx="232" cy="248" rx="28" ry="52" fill="#F0F4F8" transform="rotate(12 232 248)"/>
+              <!-- Coffee cup in right arm -->
+              <rect x="212" y="254" width="36" height="30" rx="4" fill="#4A90D9"/>
+              <rect x="210" y="248" width="40" height="8" rx="3" fill="#5BA3E8"/>
+              <path d="M248 260 Q258 265 248 272" stroke="#4A90D9" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <!-- Steam -->
+              <path d="M220 244 Q223 236 220 228" stroke="#A0B4C8" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <path d="M230 242 Q233 232 230 222" stroke="#A0B4C8" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <path d="M240 244 Q243 236 240 228" stroke="#A0B4C8" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <!-- Feet -->
+              <ellipse cx="128" cy="320" rx="34" ry="18" fill="#E2E8F0"/>
+              <ellipse cx="192" cy="320" rx="34" ry="18" fill="#E2E8F0"/>
+              <!-- Belly spot -->
+              <ellipse cx="160" cy="248" rx="42" ry="50" fill="white" opacity="0.4"/>
+              <!-- Scarf -->
+              <path d="M104 185 Q160 198 216 185" stroke="#4A90D9" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M104 185 Q98 200 108 210" stroke="#4A90D9" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M108 210 Q112 220 104 228" stroke="#5BA3E8" stroke-width="10" stroke-linecap="round" fill="none"/>
+            </svg>
+            <div class="mascot-shadow"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>스크롤</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">About Us</p>
+          <h2 class="section__title">북극의 고요함을<br />담은 공간</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__card">
+            <div class="about__card-icon">❄️</div>
+            <h3 class="about__card-title">청명한 공기</h3>
+            <p class="about__card-desc">북극의 맑은 공기처럼 깨끗하고 여유로운 공간에서 온전히 쉬어가세요.</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">☕</div>
+            <h3 class="about__card-title">정성스러운 한 잔</h3>
+            <p class="about__card-desc">엄선된 원두와 신선한 재료로 매일 아침 정성껏 준비한 음료를 드립니다.</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">🌿</div>
+            <h3 class="about__card-title">느린 시간</h3>
+            <p class="about__card-desc">바쁜 일상에서 잠시 벗어나 나만의 여유로운 시간을 만끽하세요.</p>
+          </div>
+        </div>
+        <div class="about__story">
+          <div class="about__story-img">
+            <div class="story-img-placeholder">
+              <svg viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="280" fill="#EBF4FD"/>
+                <circle cx="200" cy="100" r="50" fill="#D0E8F8"/>
+                <ellipse cx="200" cy="200" rx="70" ry="30" fill="#D0E8F8"/>
+                <text x="200" y="260" text-anchor="middle" font-family="Noto Sans KR" font-size="14" fill="#6B9AB8">카페 내부 사진</text>
+              </svg>
+            </div>
+          </div>
+          <div class="about__story-text">
+            <p class="about__story-label">Our Story</p>
+            <h3 class="about__story-title">따뜻한 마음이<br />만든 공간</h3>
+            <p class="about__story-body">
+              2020년, 작은 꿈에서 시작한 북극곰 카페는 도시 한복판에서도
+              북극의 고요함을 느낄 수 있는 공간을 만들고자 했습니다.
+            </p>
+            <p class="about__story-body">
+              차가운 북극과 따뜻한 커피의 대비처럼, 우리의 공간은
+              차분하지만 따뜻한 위로를 드립니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Signature Menu</p>
+          <h2 class="section__title">시그니처 메뉴</h2>
+        </div>
+        <div class="menu__tabs" role="tablist">
+          <button class="menu__tab menu__tab--active" data-tab="coffee" role="tab">커피</button>
+          <button class="menu__tab" data-tab="nonCoffee" role="tab">논커피</button>
+          <button class="menu__tab" data-tab="dessert" role="tab">디저트</button>
+        </div>
+        <div class="menu__grid" id="menuGrid">
+          <!-- Coffee -->
+          <div class="menu__item" data-category="coffee">
+            <div class="menu__item-img">☕</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">폴라 아메리카노</h3>
+              <p class="menu__item-desc">청명한 북극을 담은 깔끔한 아메리카노</p>
+              <span class="menu__item-price">4,500원</span>
+            </div>
+          </div>
+          <div class="menu__item" data-category="coffee">
+            <div class="menu__item-img">🥛</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">아틱 라떼</h3>
+              <p class="menu__item-desc">부드러운 우유 거품이 눈처럼 쌓인 라떼</p>
+              <span class="menu__item-price">5,500원</span>
+            </div>
+          </div>
+          <div class="menu__item" data-category="coffee">
+            <div class="menu__item-img">🍵</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">스노우 바닐라 라떼</h3>
+              <p class="menu__item-desc">달콤한 바닐라향이 가득한 시그니처</p>
+              <span class="menu__item-price">6,000원</span>
+            </div>
+          </div>
+          <!-- Non Coffee -->
+          <div class="menu__item hidden" data-category="nonCoffee">
+            <div class="menu__item-img">🫐</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">블루베리 에이드</h3>
+              <p class="menu__item-desc">새콤달콤한 블루베리와 탄산의 조화</p>
+              <span class="menu__item-price">5,500원</span>
+            </div>
+          </div>
+          <div class="menu__item hidden" data-category="nonCoffee">
+            <div class="menu__item-img">🍵</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">폴라 말차 라떼</h3>
+              <p class="menu__item-desc">깊은 말차 향이 인상적인 논커피 라떼</p>
+              <span class="menu__item-price">6,000원</span>
+            </div>
+          </div>
+          <div class="menu__item hidden" data-category="nonCoffee">
+            <div class="menu__item-img">🍋</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">레몬 진저 티</h3>
+              <p class="menu__item-desc">상큼한 레몬과 생강의 따뜻한 조화</p>
+              <span class="menu__item-price">5,000원</span>
+            </div>
+          </div>
+          <!-- Dessert -->
+          <div class="menu__item hidden" data-category="dessert">
+            <div class="menu__item-img">🍰</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">북극곰 치즈케이크</h3>
+              <p class="menu__item-desc">북극곰 모양의 귀여운 뉴욕 치즈케이크</p>
+              <span class="menu__item-price">7,500원</span>
+            </div>
+          </div>
+          <div class="menu__item hidden" data-category="dessert">
+            <div class="menu__item-img">🍩</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">스노우볼 도넛</h3>
+              <p class="menu__item-desc">슈가 파우더가 눈처럼 덮인 도넛</p>
+              <span class="menu__item-price">3,500원</span>
+            </div>
+          </div>
+          <div class="menu__item hidden" data-category="dessert">
+            <div class="menu__item-img">🧊</div>
+            <div class="menu__item-info">
+              <h3 class="menu__item-name">아이스 바닐라 바움쿠헨</h3>
+              <p class="menu__item-desc">바닐라 크림을 곁들인 촉촉한 바움쿠헨</p>
+              <span class="menu__item-price">4,500원</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section class="visit section" id="visit">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__label">Find Us</p>
+          <h2 class="section__title">방문하기</h2>
+        </div>
+        <div class="visit__grid">
+          <div class="visit__info">
+            <div class="visit__info-item">
+              <div class="visit__info-icon">📍</div>
+              <div>
+                <p class="visit__info-label">주소</p>
+                <p class="visit__info-value">서울특별시 마포구 연남동 123-45<br />북극곰 빌딩 1층</p>
+              </div>
+            </div>
+            <div class="visit__info-item">
+              <div class="visit__info-icon">🕐</div>
+              <div>
+                <p class="visit__info-label">운영시간</p>
+                <p class="visit__info-value">평일 09:00 — 21:00<br />주말 10:00 — 22:00</p>
+              </div>
+            </div>
+            <div class="visit__info-item">
+              <div class="visit__info-icon">📞</div>
+              <div>
+                <p class="visit__info-label">전화</p>
+                <p class="visit__info-value">02-1234-5678</p>
+              </div>
+            </div>
+            <div class="visit__info-item">
+              <div class="visit__info-icon">🚇</div>
+              <div>
+                <p class="visit__info-label">교통</p>
+                <p class="visit__info-value">홍대입구역 3번 출구에서 도보 5분</p>
+              </div>
+            </div>
+          </div>
+          <div class="visit__map">
+            <div class="map-placeholder">
+              <div class="map-placeholder__inner">
+                <span>🗺️</span>
+                <p>지도 영역</p>
+                <p class="map-placeholder__sub">서울 마포구 연남동</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <div class="cta__mascot">🐻‍❄️</div>
+        <h2 class="cta__title">오늘, 북극곰 카페에서<br />잠깐 쉬어가세요.</h2>
+        <p class="cta__desc">따뜻한 한 잔과 함께 일상의 쉼표를 찍어보세요.</p>
+        <a href="tel:02-1234-5678" class="btn btn--primary">예약 문의하기</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">🐻‍❄️ 북극곰 카페</span>
+        <p class="footer__tagline">고요한 설원, 한 잔의 따뜻함</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about">소개</a>
+        <a href="#menu">메뉴</a>
+        <a href="#visit">방문하기</a>
+      </div>
+      <p class="footer__copy">© 2024 북극곰 카페. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
